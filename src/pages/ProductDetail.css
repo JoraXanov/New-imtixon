@@ -1,0 +1,316 @@
+
+
+.detail_wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 20px 60px;
+}
+
+
+
+.detail_asosiy {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.detail_rasmlar {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+}
+
+.kichik_rasmlar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.kichik_rasm {
+  width: 70px;
+  height: 80px;
+  object-fit: contain;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #f5f5f5;
+  padding: 4px;
+  transition: border-color 0.2s;
+}
+
+.kichik_rasm.aktiv,
+.kichik_rasm:hover {
+  border-color: #111;
+}
+
+.katta_rasm_container {
+  flex: 1;
+  background: #f5f5f5;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.katta_rasm {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+
+.detail_malumot {
+  flex: 1;
+  padding-top: 8px;
+}
+
+.detail_nomi {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.detail_reyting {
+  font-size: 18px;
+  margin-bottom: 14px;
+  color: #444;
+}
+
+.detail_reyting span {
+  font-size: 14px;
+  color: #777;
+}
+
+
+.detail_narx_qator {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.detail_narx {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111;
+}
+
+.detail_eski_narx {
+  font-size: 20px;
+  color: #bbb;
+  text-decoration: line-through;
+}
+
+.detail_chegirma {
+  font-size: 13px;
+  background: #ffe0e0;
+  color: #e00;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.detail_tavsif {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 4px;
+}
+
+
+q
+.tanlash_blok {
+  margin-bottom: 4px;
+}
+
+.tanlash_nom {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.ranglar {
+  display: flex;
+  gap: 10px;
+}
+
+.rang_btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.rang_btn.tanlangan {
+  border-color: #111;
+  outline: 2px solid #fff;
+  outline-offset: -4px;
+}
+
+.olchamlar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.olcham_btn {
+  padding: 8px 20px;
+  border-radius: 30px;
+  border: 1.5px solid #ddd;
+  background: #f5f5f5;
+  font-size: 14px;
+  cursor: pointer;
+  color: #333;
+}
+
+.olcham_btn:hover {
+  border-color: #111;
+}
+
+.olcham_btn.tanlangan_olcham {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+.savat_qator {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.miqdor_blok {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: #f5f5f5;
+  border-radius: 30px;
+  padding: 6px 4px;
+}
+
+.miqdor_blok button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  color: #111;
+  border-radius: 50%;
+}
+
+.miqdor_blok button:hover {
+  background: #e0e0e0;
+}
+
+.miqdor_blok span {
+  font-size: 16px;
+  font-weight: 600;
+  min-width: 32px;
+  text-align: center;
+  color: #111;
+}
+
+.savat_btn {
+  flex: 1;
+  padding: 14px 0;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.savat_btn:hover {
+  background: #333;
+}
+
+.topilmadi {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.topilmadi h2 {
+  font-size: 24px;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.topilmadi a {
+  color: #111;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) { 
+  .detail_asosiy {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .detail_rasmlar {
+    flex-direction: column-reverse;
+    width: 100%;
+  }
+
+  .kichik_rasmlar {
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .kichik_rasm {
+    width: 80px;
+    height: 80px;
+  }
+
+  .katta_rasm_container {
+    width: 100%;
+    min-height: auto;
+    height: 350px;
+  }
+
+  .katta_rasm {
+    max-height: 100%;
+  }
+
+  .detail_nomi {
+    font-size: 26px;
+  }
+
+  .detail_narx {
+    font-size: 26px;
+  }
+
+  .savat_qator {
+    flex-direction: row;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .miqdor_blok {
+    padding: 8px 10px;
+    justify-content: space-between;
+    width: 120px;
+  }
+
+  .miqdor_blok button {
+    width: 28px;
+    height: 28px;
+  }
+
+  .savat_btn {
+    padding: 14px 0;
+  }
+}

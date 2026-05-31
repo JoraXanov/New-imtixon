@@ -1,0 +1,55 @@
+.App-box{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.App-p {
+    text-align: center;
+    color: white;
+    background-color: black;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    letter-spacing: 1px;
+    font-size: 14px;
+    width: 100%;
+    animation: slideDown 0.8s ease;
+}
+
+.App-a {
+    color: rgba(80, 120, 255, 0.95);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.App-a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .App-p {
+        font-size: 12px;
+        padding: 8px;
+        height: auto;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+}

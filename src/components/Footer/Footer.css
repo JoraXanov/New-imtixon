@@ -1,0 +1,106 @@
+.tag-qism {
+  background-color: #f0f0f0;
+  padding: 60px 20px 20px;
+  margin-top: 100px;
+  position: relative;
+}
+
+.obuna-quti {
+  background-color: #000;
+  color: #fff;
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: -130px auto 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.obuna-quti h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.kiritish-qismi {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 350px;
+}
+
+.pochta-input, .obuna-tugma {
+  width: 100%;
+  padding: 15px 20px;
+  border-radius: 30px;
+  border: none;
+  font-size: 14px;
+}
+
+.pochta-input {
+  background-color: #fff;
+  outline: none;
+}
+
+.obuna-tugma {
+  background-color: #fff;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.padval-asosiy {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #ddd;
+}
+
+.padval-ustun h1 {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0 0 15px;
+}
+
+.padval-ustun h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 20px;
+  letter-spacing: 2px;
+}
+
+.padval-ustun p {
+  color: #666;
+  font-size: 14px;
+  margin: 0 0 12px;
+  max-width: 250px;
+  cursor: pointer;
+}
+
+.padval-past {
+  max-width: 1200px;
+  margin: 20px auto 0;
+  color: #666;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .obuna-quti {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .kiritish-qismi {
+    width: 100%;
+  }
+  .padval-asosiy {
+    flex-direction: column;
+  }
+}

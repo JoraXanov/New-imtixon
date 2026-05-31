@@ -1,0 +1,49 @@
+.mijozlar-qutisi {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.mijozlar-sarlavha {
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  color: #000;
+}
+
+.mijoz-karta {
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 24px;
+  background-color: #fff;
+  height: 100%;
+}
+
+.mijoz-ism {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #000;
+}
+
+.tasdiq-belgi {
+  color: #fff;
+  background-color: #00c853;
+  border-radius: 50%;
+  font-size: 11px;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mijoz-matn {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
